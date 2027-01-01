@@ -5,6 +5,9 @@
         "magento/framework": "103.0.*",
         "magento/magento-composer-installer": "*"
     },
+    "conflict": {
+        "liquidlab-agency/magento2-gdpr-consent": "<1.0.7"
+    },
     "require-dev": {
         "magento/magento-coding-standard": "~6"
     },
