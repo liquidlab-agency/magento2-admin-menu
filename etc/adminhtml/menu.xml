@@ -35,5 +35,14 @@
              sortOrder="8000"
              parent="Liquidlab_AdminMenu::menu"
              resource="Liquidlab_AdminMenu::configuration"/>
+        <!-- Shared by the GDPR modules, so it must not depend on any one of them. It uses the menu's
+             own ACL resource: access is decided by each grid inside it. -->
+        <add id="Liquidlab_AdminMenu::gdpr"
+             title="GDPR"
+             module="Liquidlab_AdminMenu"
+             translate="title"
+             sortOrder="8100"
+             parent="Liquidlab_AdminMenu::menu"
+             resource="Liquidlab_AdminMenu::menu"/>
     </menu>
 </config>
